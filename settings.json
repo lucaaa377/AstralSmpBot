@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobos13.aternos.me",
-    "port": 29195,
+    "ip": "AstralVoidSmp.aternos.me:57441",
+    "port": 57441,
     "version": "1.21.1"
   },
   "position": {
